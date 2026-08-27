@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - BookLanding Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="{{ url_for('static', filename='img/favicon.png') }}" rel="icon">
+  <link href="{{ url_for('static', filename='img/apple-touch-icon.png') }}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{{ url_for('static', filename='vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='vendor/bootstrap-icons/bootstrap-icons.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='vendor/aos/aos.css') }}" rel="stylesheet">
+  <link href="{{ url_for('static', filename='vendor/swiper/swiper-bundle.min.css') }}" rel="stylesheet"> 
+
+  <!-- Main CSS File -->
+  <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet"> 
+
+  <!-- =======================================================
+  * Template Name: BookLanding
+  * Template URL: https://bootstrapmade.com/bootstrap-book-landing-page-template/
+  * Updated: Mar 02 2025 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center position-relative">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="{{ url_for('static', filename='img/logo.webp" alt="" ') }}"> -->
+
+        <!-- Uncomment the line below if you also wish to use a text logo -->
+        <!-- <h1 class="sitename">BookLanding</h1>< -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#excerpt">Dashboard</a></li>
+          <li><a href="#about-author">Story</a></li>
+          <li><a href="#testimonials"></a></li>
+          <li><a href="#purchase"></a></li>
+          <li><a href="#faq"></a></li>
+          <li><a href="#contact"></a></li>
+      
+                  <li><a href="#"></a></li>
+                  <li><a href="#"></a></li>
+                  <li><a href="#"></a></li>
+                  <li><a href="#"></a></li>
+                  <li><a href="#"></a></li>
+                </ul>
+              </li>
+              <li><a href="#"></a></li>
+              <li><a href="#"></a></li>
+              <li><a href="#"></a></li>
+            </ul>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-5">
+            <div class="book-hero-content" data-aos="fade-up" data-aos-delay="200">
+              <span class="book-genre">Data Analytics</span>
+              <h1>Agriculture Data Insights</h1>
+              <p class="book-subtitle">A comprehensive look at crop yields,climate impact,and modern farming trends.</p>
+              <div class="author">
+                <span></span>
+                <h3></h3>
+              </div>
+              <p class="book-description">
+                Explore interactive dashboards and data stories designed to help you make informed,data-driven decisions for the future of agriculture.
+              </p>
+              <div class="hero-cta">
+                <a href="#purchase" class="btn-primary">View Dashboard</a>
+                <a href="#excerpt" class="btn-outline">Read the Story</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 d-flex justify-content-center justify-content-lg-end" data-aos="zoom-out" data-aos-delay="300">
+            <div class="book-cover">
+              <img src="{{ url_for('static', filename='tractor.jpg') }}" alt="tractor">
+              <div class="book-shadow"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <div class="about-book-img" data-aos="fade-right" data-aos-delay="200">
+              <img src="{{ url_for('static', filename='tractor2.jpg') }}" alt="tractor2">    
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="about-book-content" data-aos="fade-left" data-aos-delay="300">
+              <h2>About Our Data</h2>
+              <div class="book-category">
+                <span><i class="bi bi-bar-chart-line"></i>Visual Analytics</span>
+                <span><i class="bi bi-globe2"></i>Global Trends</span>
+              </div>
+              <p>
+                Our interactive dashboards provide unparalleled visibility into the data shaping modern agriculture.By aggregating diverse datasets-ranging from local crop yields to global climate shifts-we aim to empower farmers,policymakers,and industry leaders with actionable intelligence.
+              </p>
+              <p>
+                Dive deep into the metrics that matter most.analyze historical trends to forecast future outcomes,optimize resource distribution,and build resilient agricultural systems capable of meeting tomorrow's global demands.
+              </p>
+
+              <div class="highlights">
+                <h3>What You'll Discover:</h3>
+                <ul>
+                  <li>
+                    <i class="bi bi-check-circle"></i>
+                    <span>In-depth regional crop performance analytics</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle"></i>
+                    <span>Interactive climate impact models</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle"></i>
+                    <span>Market trends and agricultural economics</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle"></i>
+                    <span>Sustainable farming practice outcomes</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /About Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>What Makes This Dashboard Special</h2>
+        <p>Comprehensive,interactive,and actionable metrics for modern agriculture</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="feature-icon">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <h3>Data Visualization</h3>
+              <p>Easily digest complex agricultural data through our interactive and visually appealing Tableau dashboards.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="feature-icon">
+                <i class="bi bi-cloud-sun"></i>
+              </div>
+              <h3>Climate Tracking</h3>
+              <p>Monitor weather patterns and climate shifts to understand their direct impact on farming operations.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="feature-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h3>Yield Forecasting</h3>
+              <p>Utilize historical crop yield data to project future harvets and optimize supply chain logistics.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+              <div class="feature-icon">
+                <i class="bi bi-globe"></i>
+              </div>
+              <h3>Global Insights</h3>
+              <p>Compare agricultural performance across different regions to identify successful methods and areas for improvement.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+              <div class="feature-icon">
+                <i class="bi bi-droplet"></i>
+              </div>
+              <h3>Resource Management</h3>
+              <p>Track water usage,soil quality,and resource distribution to promotr sustainable farming practices.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+              <div class="feature-icon">
+                <i class="bi bi-currency-dollar"></i>
+              </div>
+              <h3>Market Economics</h3>
+              <p>Analyze the financial trends of agricultural commodities to make smarter economic decisions year over year.</p>
+            </div>
+          </div>
+        </div>
+    </section><!-- /Features Section -->
+
+    <!-- Excerpt Section -->
+    <section id="excerpt" class="excerpt section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Agriculture Insight Dashboard</h2>
+        <p>Interactive data visualizations powered by Tableau</p>
+      </div><!-- End Section Title -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+  <div class="dashboard-wrapper">
+    <iframe
+      src="https://public.tableau.com/views/IndiasAgriculturalCropProductionAnalysis_17869764555690/Dashboard2?:showVizHome=no"
+      width="100%"
+      height="850"
+      frameborder="0"
+      title="Agriculture Insight_Dashboard">
+    </iframe>
+  </div>
+</div>
+    </section><!-- /Excerpt Section -->
+<!-- Agriculture Insight Story Section -->
+<section id="story" class="excerpt section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Agriculture Insights Story</h2>
+    <p>Explore the data-driven story behind agricultural insights</p>
+  </div><!-- End Section Title -->
+<div class="container" data-aos="fade-up" data-aos-delay="100">
+  <div class="dashboard-wrapper">
+    <iframe
+      src="https://public.tableau.com/views/IndiasAgriculturalCropProductionAnalysis_17869764555690/Story4?:showVizHome=no"
+      width="100%"
+      height="850"
+      frameborder="0"
+      title="India's Agricultural Crop Production Analysis">
+    </iframe>
+  </div>
+</div>
+  
+
+</section><!-- /Agriculture Insight Story Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <h3 class="sitename"></h3>
+      <p></p>
+      <div class="social-links d-flex justify-content-center">
+        <a href=""><i class="bi bi-twitter-x"></i></a>
+        <a href=""><i class="bi bi-facebook"></i></a>
+        <a href=""><i class="bi bi-instagram"></i></a>
+        <a href=""><i class="bi bi-skype"></i></a>
+        <a href=""><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="container">
+        <div class="copyright">
+          <span></span> <strong class="px-1 sitename"></strong> <span></span>
+        </div>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{{ url_for('static', filename='vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+<script src="{{ url_for('static', filename='vendor/php-email-form/validate.js') }}"></script>
+<script src="{{ url_for('static', filename='vendor/aos/aos.js') }}"></script>
+<script src="{{ url_for('static', filename='vendor/swiper/swiper-bundle.min.js') }}"></script>
+  <!-- Main JS File -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+
+</html>
